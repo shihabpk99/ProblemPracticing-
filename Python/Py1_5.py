@@ -12,6 +12,15 @@ num1 = 20
 num2 = 10
 sum = num1 + num2
 print("Sum of", num1, "and", num2, "is", sum)
-print("Average of", num1, "and", num2, "is", sum/2)
+
+
+num3 = input("Enter a number: ")
+num4 = input("Enter another number: ")
+average = (int(num3) + int(num4)) / 2
+print("Average of", num3, "and", num4, "is", average)
+
+
+
+
 
 print("First", "Second", "Third", sep="\n")
